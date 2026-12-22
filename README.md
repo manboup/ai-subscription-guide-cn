@@ -10,6 +10,7 @@
 | [Claude Pro / Max / Ultra](docs/claude.md) | 注册时的手机验证、身份验证、付款方式、新旧档位名称对照 |
 | [Google AI Pro / Ultra（Gemini）](docs/google-ai.md) | 账号地区怎么判定、付款资料、订阅入口 |
 | [Grok：X Premium、SuperGrok 和 The X Subscription](docs/grok.md) | 新旧套餐名称对照、手机验证、付款和退款 |
+| [Antigravity（反重力）扫码验证](docs/antigravity-qr-verify.md) | 扫码过不去的四种办法、各自卡在哪、常见报错怎么处理 |
 | [常见问题](docs/faq.md) | 代充和成品号的区别、卡密怎么兑换、接码什么时候才需要 |
 
 ## 三条路，先有个概念
